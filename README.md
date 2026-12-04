@@ -51,6 +51,8 @@ Documentation hub: https://jarvisosorio.com/open-source/ · Labs: https://labs.j
 Long-form essays: https://github.com/JarvisOsorio/writings
 
 ## Recent technical writing (2026-12)
-- [Your agent said "done." That is not a postcondition.](https://dev.to/jarvisosorio/your-agent-said-done-that-is-not-a-postcondition-56jj) — Agent Outcome postconditions
+- [Your agent said "done." That is not a postcondition.](https://dev.to/jarvisosorio/your-agent-said-done-that-is-not-a-postcondition-56jj) — Agent Outcome
+- [MCP config is a security boundary](https://dev.to/jarvisosorio/why-your-ai-agents-mcp-config-is-a-security-boundary-not-a-convenience-file-4948) — mcp-pordego
+- [Agent AI and finance rails](https://dev.to/jarvisosorio/agent-ai-and-finance-rails-capability-without-a-constitution-is-a-bug-2396) — spend constitutions
 - Hub: https://jarvisosorio.com · Open source: https://jarvisosorio.com/open-source/
 
