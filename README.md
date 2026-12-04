@@ -49,3 +49,8 @@ Documentation hub: https://jarvisosorio.com/open-source/ · Labs: https://labs.j
 - MCP security and local-first agent tooling
 
 Long-form essays: https://github.com/JarvisOsorio/writings
+
+## Recent technical writing (2026-12)
+- [Your agent said "done." That is not a postcondition.](https://dev.to/jarvisosorio/your-agent-said-done-that-is-not-a-postcondition-56jj) — Agent Outcome postconditions
+- Hub: https://jarvisosorio.com · Open source: https://jarvisosorio.com/open-source/
+
